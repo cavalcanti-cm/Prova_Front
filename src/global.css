@@ -1,0 +1,332 @@
+:root {
+  --purple: #6a0dad;
+  --blue: #1e90ff;
+  --white-translucent: rgba(255, 255, 255, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, var(--purple), var(--blue));
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.6);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #ffd700;
+}
+
+/* Página */
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* Formulário */
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+  width: 100%;
+}
+
+.form-filme {
+  background-color: rgba(0, 0, 0, 0.75);
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.form-filme h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.form-filme label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.form-filme input {
+  margin-top: 0.3rem;
+  padding: 0.7rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #333;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.form-filme input::placeholder {
+  color: #bbb;
+}
+
+/* Botão */
+.btn-submit {
+  background-color: var(--purple);
+  color: #fff;
+  font-weight: bold;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #5a0ca0;
+}
+
+/* Imagem */
+.preview-capa img {
+  max-width: 100%;
+  border-radius: 6px;
+  margin-top: 1rem;
+  box-shadow: 0 0 8px rgba(0,0,0,0.4);
+}
+
+/* Busca */
+.busca-input,
+.search-input {
+  padding: 0.8rem 1rem;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+  border: none;
+  background-color: var(--white-translucent);
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  box-shadow: 0 0 15px rgba(255,255,255,0.5);
+}
+
+.search-input::placeholder,
+.busca-input::placeholder {
+  color: #ddd;
+}
+
+/* Lista de filmes */
+.lista-filmes,
+.lista-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.card-filme,
+.filme-card,
+.movie-card {
+  background-color: var(--white-translucent);
+  border-radius: 10px;
+  padding: 1rem;
+  width: 280px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.4);
+  backdrop-filter: blur(4px);
+  transition: transform 0.3s;
+  text-align: center;
+}
+
+.card-filme:hover,
+.movie-card:hover {
+  transform: scale(1.03);
+}
+
+.card-filme h2,
+.movie-title,
+.filme-card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.card-filme p,
+.movie-card p,
+.filme-card p {
+  font-size: 1rem;
+  color: #eee;
+  margin: 0.3rem 0;
+}
+
+.movie-poster,
+.filme-poster {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Informações */
+.informacoes {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px;
+  background-color: #f9f9f9;
+  text-align: center;
+  max-width: 300px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  color: #333;
+}
+
+.informacoes h2 {
+  font-size: 1.5em;
+  margin-bottom: 8px;
+}
+
+.informacoes p {
+  font-size: 1em;
+  color: #666;
+  margin: 4px 0;
+}
+
+/* Login */
+.login-container {
+  max-width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-input {
+  margin-bottom: 10px;
+  padding: 8px;
+  font-size: 16px;
+}
+
+.login-button {
+  padding: 10px;
+  font-size: 16px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-erro {
+  color: red;
+  margin-top: 10px;
+}
+
+/* Perfil */
+.perfil-container {
+  color: #222;
+}
+
+/* Home */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(to bottom right, #6a11cb, #2575fc);
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.home-container h1 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(to bottom right, #6a11cb, #2575fc);
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.home-container h1 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.home-container .search-input {
+  padding: 12px 20px;
+  font-size: 18px;
+  width: 100%;
+  max-width: 400px;
+  border: none;
+  border-radius: 30px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  margin-bottom: 30px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+}
+
+.home-container .search-input::placeholder {
+  color: #ddd;
+}
+
+.home-container .search-input:focus {
+  outline: none;
+  box-shadow: 0 0 15px rgba(255,255,255,0.5);
+}
